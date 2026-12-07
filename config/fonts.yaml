@@ -1,8 +1,20 @@
-# The measurement font for each font used in a template placeholder box (contract C7, C10).
-# The app measures text with the bundled TeX Gyre Adventor in place of Century Gothic.
-# Every font in a placeholder box needs an entry here.
-# Read-only in the app. The developer edits this file.
+# How the app measures each font used in a template text box.
+# The app reads this file; only the developer edits it.
+# A new font in a template text box needs an entry under both fonts and metrics.
 schemaVersion: 1
+
+# The bundled font the app measures with, in place of each template font.
 fonts:
   "Century Gothic": "TeX Gyre Adventor"
   "Century Gothic Bold": "TeX Gyre Adventor Bold"
+
+# How each font renders in Google Slides compared with its measurement font.
+#   lineHeight: line height as a multiple of the font size (replaces the measurement font's own).
+#   widthScale: multiplies the measured text width (1.0 when left out).
+metrics:
+  "Century Gothic":
+    lineHeight: 1.23
+    widthScale: 1.0
+  "Century Gothic Bold":
+    lineHeight: 1.23
+    widthScale: 1.0
