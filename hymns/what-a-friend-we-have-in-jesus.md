@@ -1,0 +1,23 @@
+---
+schemaVersion: 1
+id: what-a-friend-we-have-in-jesus
+title: What a Friend We Have in Jesus
+language: en
+---
+What a friend we have in Jesus
+All our sins and griefs to bear
+And what a privilege to carry
+Everything to God in prayer
+Oh, what peace we often forfeit
+Oh, what needless pain we bear
+All because we do not carry
+Everything to God in prayer
+
+Have we trials and temptations?
+Is there trouble anywhere?
+We should never be discouraged
+Take it to the Lord in prayer
+Can we find a friend so faithful
+Who will all our sorrows share?
+Jesus knows our every weakness
+Take it to the Lord in prayer
