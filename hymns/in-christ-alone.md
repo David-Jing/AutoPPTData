@@ -1,8 +1,8 @@
 ---
 schemaVersion: 1
-id: in-christ-alone
-title: In Christ Alone
-language: en
+id: "in-christ-alone"
+title: "In Christ Alone"
+language: "en"
 ---
 In Christ alone my hope is found
 He is my light, my strength, my song

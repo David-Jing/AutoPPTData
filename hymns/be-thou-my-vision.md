@@ -1,8 +1,8 @@
 ---
 schemaVersion: 1
-id: be-thou-my-vision
-title: Be Thou My Vision
-language: en
+id: "be-thou-my-vision"
+title: "Be Thou My Vision"
+language: "en"
 ---
 Be thou my vision, O Lord of my heart
 Naught be all else to me, save that thou art
