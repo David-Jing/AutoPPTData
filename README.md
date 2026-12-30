@@ -19,6 +19,8 @@ title: "Amazing Grace"
 language: "en"
 aliases:
 - "Amazing Grace How Sweet the Sound"
+updated: "2026-12-29"
+updatedBy: "David"
 ---
 Amazing grace how sweet the sound
 That saved a wretch like me
@@ -29,6 +31,7 @@ I once was lost but now am found
 - `id` matches the file name: lower-case letters and digits joined by hyphens.
 - `aliases` (optional) are other titles the hymn search also finds.
 - `language` is `en`, or `zh-Hant` for Chinese lyrics.
+- `updated` and `updatedBy` (written by the app) are the date of the last save from the app and the name of the person who saved it. Migrated hymns that nobody has saved since have neither.
 - The lyrics are in sung order. A blank line starts a new slide.
 
 ## How hymns change
