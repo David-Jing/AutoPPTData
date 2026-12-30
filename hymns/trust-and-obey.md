@@ -3,9 +3,10 @@ schemaVersion: 1
 id: "trust-and-obey"
 title: "Trust and Obey"
 language: "en"
+updated: "2026-12-29"
+updatedBy: "David"
 ---
-When we walk with the Lord in the
-light of His Word
+When we walk with the Lord in the light of His Word
 What a glory He sheds on our way!
 While we do His good will,
 He abides with us still
